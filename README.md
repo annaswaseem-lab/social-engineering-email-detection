@@ -1,8 +1,8 @@
-# Spam and Phishing Email Detection: Language Models, BERT Encoders, T5 and BART
+# Spam and Phishing Email Detection: Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
 
-Experiment notebooks for the paper *"Prompting, LoRA or Full Fine Tuning: A Controlled Comparison of 21 Models for Spam and Phishing Email Detection"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
+Experiment notebooks for the paper *"Prompting, LoRA or Full Fine Tuning: A Controlled Comparison of 30 Models for Spam and Phishing Email Detection"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
 
-All 22 experiments are public Kaggle notebooks with full code, outputs and trained weights. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint).
+All 31 experiments are public Kaggle notebooks with full code, outputs and trained models. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint).
 
 Dataset: [Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset) (Kaggle, CC BY-SA 4.0).
 
@@ -32,3 +32,12 @@ Dataset: [Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullaha
 | | T5-large | https://www.kaggle.com/code/awasim/phishing-seq2seq-t5-large |
 | | BART-base | https://www.kaggle.com/code/awasim/phishing-seq2seq-bart-base |
 | | BART-large | https://www.kaggle.com/code/awasim/phishing-seq2seq-bart-large |
+| Deep learning (DL), trained from scratch | RNN | https://www.kaggle.com/code/awasim/phishing-dl-rnn |
+| | LSTM | https://www.kaggle.com/code/awasim/phishing-dl-lstm |
+| | GRU | https://www.kaggle.com/code/awasim/phishing-dl-gru |
+| | BiLSTM | https://www.kaggle.com/code/awasim/phishing-dl-bilstm |
+| | CNN | https://www.kaggle.com/code/awasim/phishing-dl-cnn |
+| | CNN-BiLSTM (hybrid) | https://www.kaggle.com/code/awasim/phishing-dl-cnn-bilstm |
+| Classic machine learning (ML), TF-IDF features | SVM | https://www.kaggle.com/code/awasim/phishing-ml-svm |
+| | Naive Bayes | https://www.kaggle.com/code/awasim/phishing-ml-naive-bayes |
+| | Decision Tree | https://www.kaggle.com/code/awasim/phishing-ml-decision-tree |
