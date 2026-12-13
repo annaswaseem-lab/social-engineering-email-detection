@@ -1,4 +1,4 @@
-# Spam and Phishing Email Detection: Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
+# Detecting Social Engineering Emails: Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
 
 Experiment notebooks for the paper *"Detecting Social Engineering Emails: A Controlled Comparison of Prompting, Fine Tuning and Training From Scratch Across 30 Models"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
 
