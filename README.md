@@ -1,6 +1,6 @@
 # Spam and Phishing Email Detection: Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
 
-Experiment notebooks for the paper *"Prompting, LoRA or Full Fine Tuning: A Controlled Comparison of 30 Models for Spam and Phishing Email Detection"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
+Experiment notebooks for the paper *"Detecting Social Engineering Emails: A Controlled Comparison of Prompting, Fine Tuning and Training From Scratch Across 30 Models"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
 
 All 31 experiments are public Kaggle notebooks with full code, outputs and trained models. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint).
 
