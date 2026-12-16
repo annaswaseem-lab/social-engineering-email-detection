@@ -1,8 +1,8 @@
-# Detecting Social Engineering Emails: Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
+# Detecting Social Engineering Emails: Large Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
 
-Experiment notebooks for the paper *"Detecting Social Engineering Emails: A Controlled Comparison of Prompting, Fine Tuning and Training From Scratch Across 30 Models"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
+Experiment notebooks for the paper *"Fine-Tuned ModernBERT-Base Outperforms LLMs and Classical Models in Detecting Social Engineering Emails"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
 
-All 31 experiments are public Kaggle notebooks with full code, outputs and trained models. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint).
+All 31 experiments are public Kaggle notebooks with full code, outputs and trained models. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint). The proposed detector is the fine tuned ModernBERT-base model (99.56% F1 on the test set).
 
 Dataset: [Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullahalam/phishing-email-dataset) (Kaggle, CC BY-SA 4.0).
 
@@ -11,7 +11,7 @@ Dataset: [Phishing Email Dataset](https://www.kaggle.com/datasets/naserabdullaha
 | Class | Model | Notebook |
 |---|---|---|
 | Pilot | Qwen2.5-0.5B-Instruct | https://www.kaggle.com/code/awasim/qwen2-5-0-5b-phishing-email-classifier-sft |
-| Language models (LMs) | Llama-3.2-3B-Instruct | https://www.kaggle.com/code/awasim/phishing-llm-llama-3-2-3b-instruct |
+| Large language models (LLMs) | Llama-3.2-3B-Instruct | https://www.kaggle.com/code/awasim/phishing-llm-llama-3-2-3b-instruct |
 | | Phi-3.5-mini-instruct | https://www.kaggle.com/code/awasim/phishing-llm-phi-3-5-mini-instruct |
 | | Qwen2.5-3B-Instruct | https://www.kaggle.com/code/awasim/phishing-llm-qwen2-5-3b-instruct |
 | | Gemma-2-2B-IT | https://www.kaggle.com/code/awasim/phishing-llm-gemma-2-2b-it |
