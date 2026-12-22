@@ -1,6 +1,6 @@
 # Detecting Social Engineering Emails: Large Language Models, BERT Encoders, T5, BART, Deep Learning and Classic Machine Learning
 
-Experiment notebooks for the paper *"Fine-Tuned ModernBERT-Base Outperforms LLMs and Classical Models in Detecting Social Engineering Emails"* by Annas Wasim Malik, Rubab Javaid and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
+Experiment notebooks for the paper *"Fine-Tuned ModernBERT-Base Outperforms LLMs and Classical Models in Detecting Social Engineering Emails"* by Rubab Javaid, Annas Wasim Malik and Ali Saeed (University of Central Punjab, Lahore, Pakistan).
 
 All 31 experiments are public Kaggle notebooks with full code, outputs and trained models. Every notebook uses the same cleaned data, the same split and the same frozen test set of 6,575 emails (checked by a SHA-256 fingerprint). The proposed detector is the fine tuned ModernBERT-base model (99.56% F1 on the test set).
 
